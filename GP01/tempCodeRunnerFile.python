@@ -1,0 +1,19 @@
+import numpy as np
+
+# Original array
+ar1 = np.array([[1, 2],
+                [3, 4],
+                [5, 6],
+                [7, 8]])
+print("Original array:\n", ar1)
+
+# New column to append (same number of rows as ar1)
+new_col = np.array([9, 10, 11, 12])
+
+# Append the new column to the original array
+ar1 = np.column_stack((ar1, new_col))
+
+# Alternatively, you can use np.append with axis=1:
+# ar1 = np.append(ar1, new_col.reshape(-1, 1), axis=1)
+
+print("Array after appending new column:\n", ar1)

@@ -1,0 +1,11 @@
+import torch
+import numpy as np
+
+num_train_sample = 10000
+L = 2
+
+x1 = torch.tensor(L*np.random.rand(num_train_sample, 1), dtype=torch.float32, requires_grad=True)
+x2 = torch.tensor(np.zeros((num_train_sample, 1)), dtype=torch.float32, requires_grad=True)
+x3 = torch.tensor(L*np.ones((num_train_sample, 1)), dtype=torch.float32, requires_grad=True)
+
+print(x3)
